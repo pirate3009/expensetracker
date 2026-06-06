@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+
+    margin: 0;
+
+    padding: 0;
+
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #dbeafe,
+        #e2e8f0
+    );
+
+    font-family: 'Inter', sans-serif;
+
+    color: #1e293b;
+
+}
+
+.app-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+
+    margin-top: 5px;
+
+    border-radius: 8px;
+    border: 1px solid #ccc;
+
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 16px;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    background-color: #2563eb;
+    color: white;
+
+    margin-right: 10px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.expense-header {
+    display: flex;
+    padding: 15px;
+    font-weight: bold;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.expense-row {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.expense-column {
+    flex: 1;
+}
+
+.amount-column {
+
+    font-weight: bold;
+
+    color: #2563eb;
+
+    font-size: 18px;
+
+}
+
+.edit-btn {
+    background-color: #f59e0b;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+}
+
+
+.expense-header {
+
+    display: flex;
+
+    padding: 15px;
+
+    font-weight: bold;
+
+    background: #f8fafc;
+
+    border-radius: 8px;
+
+    margin-bottom: 10px;
+
+}
+
+.expense-row{
+    transition: 0.2s;
+}
+
+.expense-row:hover{
+    background:#f9fafb;
+}
+
+.card {
+
+    background: white;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    border-radius: 12px;
+
+    border-top: 4px solid #2563eb;
+
+    box-shadow:
+        0px 4px 12px rgba(0, 0, 0, 0.1);
+
+}
+
+.total-card {
+
+    text-align: center;
+
+}
+
+.total-heading {
+
+    color: #333;
+
+    margin-bottom: 10px;
+
+}
+
+.total-amount {
+
+    color: #2563eb;
+
+    font-size: 42px;
+
+    margin: 0;
+
+    font-weight: bold;
+
+}
