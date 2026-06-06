@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/expensetracker/static/css/main.2e10e039.css",
+    "main.js": "/expensetracker/static/js/main.b8258422.js",
+    "static/js/453.cb9d4415.chunk.js": "/expensetracker/static/js/453.cb9d4415.chunk.js",
+    "index.html": "/expensetracker/index.html",
+    "main.2e10e039.css.map": "/expensetracker/static/css/main.2e10e039.css.map",
+    "main.b8258422.js.map": "/expensetracker/static/js/main.b8258422.js.map",
+    "453.cb9d4415.chunk.js.map": "/expensetracker/static/js/453.cb9d4415.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2e10e039.css",
+    "static/js/main.b8258422.js"
+  ]
+}
